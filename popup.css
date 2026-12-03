@@ -1,0 +1,294 @@
+/* Phish Detector v1.0.0 */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 340px;
+    margin: 0;
+    padding: 18px;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1e293b;
+    transition: background 0.3s, color 0.3s;
+}
+
+h1 {
+    font-size: 23px;
+    text-align: center;
+    margin: 0 0 5px;
+}
+
+.version {
+    text-align: center;
+    font-size: 11px;
+    color: #64748b;
+    margin: 0 0 18px;
+}
+
+#info {
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+
+#info p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+#riskScore {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#status {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+    background: #e2e8f0;
+}
+
+.safe {
+    background: #dcfce7 !important;
+    color: #166534 !important;
+}
+
+.unsafe {
+    background: #fee2e2 !important;
+    color: #991b1b !important;
+}
+
+#reasons {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #64748b;
+    text-align: center;
+}
+
+#whoisBox {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 14px;
+    overflow-wrap: anywhere;
+}
+
+#whoisBox h3 {
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+#whoisBox p {
+    font-size: 12px;
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 6px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+button:focus-visible,
+.switch input:focus-visible + .slider {
+    outline: 2px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+#tips {
+    background: #eff6ff;
+    color: #1d4ed8;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 12px;
+}
+
+.disclaimer {
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.5;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* Theme Toggle */
+
+.switch {
+    position: relative;
+    display: block;
+    width: 44px;
+    height: 24px;
+    margin: 16px auto 0;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #cbd5e1;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+input:checked + .slider {
+    background: #2563eb;
+}
+
+input:checked + .slider::before {
+    transform: translateX(20px);
+}
+
+.modeLabel {
+    text-align: center;
+    font-size: 11px;
+    margin: 6px 0;
+}
+
+/* Dark Mode */
+
+body.dark {
+    background: #0f172a;
+    color: #f1f5f9;
+}
+
+.dark #info,
+.dark #whoisBox {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+.dark #status {
+    background: #334155;
+}
+
+.dark .safe {
+    background: #14532d !important;
+    color: #86efac !important;
+}
+
+.dark .unsafe {
+    background: #7f1d1d !important;
+    color: #fca5a5 !important;
+}
+
+.dark #reasons,
+.dark .version,
+.dark .disclaimer {
+    color: #94a3b8;
+}
+
+.dark #tips {
+    background: #172554;
+    color: #93c5fd;
+}
+
+.dark button {
+    background: #334155;
+}
+
+.dark button:hover {
+    background: #2563eb;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #64748b;
+    border-radius: 10px;
+}
+body {
+    width: 340px;
+    padding: 12px;
+}
+
+h1 {
+    font-size: 21px;
+}
+
+.version {
+    margin-bottom: 10px;
+}
+
+#info, #whoisBox {
+    padding: 10px;
+}
+
+#info p, #whoisBox p {
+    margin: 5px 0;
+}
+
+#status {
+    padding: 10px;
+    margin-top: 8px;
+}
+
+#whoisBox {
+    margin-top: 8px;
+}
+
+.buttons {
+    margin-top: 10px;
+    gap: 6px;
+}
+
+.switch {
+    margin-top: 10px;
+}
+
+#tips {
+    margin-top: 8px;
+    padding: 8px;
+}

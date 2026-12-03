@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Phish Detector</title>
+
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <h1>🛡️ Phish Detector</h1>
+    <p class="version">Version 1.0.0</p>
+
+    <div id="info">
+        <p>
+            <strong>Domain:</strong>
+            <span id="domain">--</span>
+        </p>
+
+        <p>
+            <strong>Protocol:</strong>
+            <span id="protocol">--</span>
+        </p>
+
+        <p>
+            <strong>Suspicious Words:</strong>
+            <span id="wordCount">0</span>
+        </p>
+
+        <p>
+            <strong>Risk Score:</strong>
+            <span id="riskScore">--</span>
+        </p>
+    </div>
+
+    <div id="status">Checking...</div>
+
+    <p id="reasons"></p>
+
+    <div id="whoisBox">
+        <h3>🌐 WHOIS Summary</h3>
+
+        <p>
+            <strong>Created:</strong>
+            <span id="created">--</span>
+        </p>
+
+        <p>
+            <strong>Expires:</strong>
+            <span id="expires">--</span>
+        </p>
+
+        <p>
+            <strong>Registrar:</strong>
+            <span id="registrar">--</span>
+        </p>
+
+        <p>
+            <strong>Domain Age:</strong>
+            <span id="age">--</span>
+        </p>
+    </div>
+
+    <div class="buttons">
+        <button id="addWhitelist">Add to Whitelist</button>
+
+        <button id="removeWhitelist">Remove from Whitelist</button>
+
+        <button id="showHistory">Show History</button>
+
+        <button id="clearHistory">Clear History</button>
+    </div>
+
+    <label class="switch">
+        <input type="checkbox"
+               id="themeToggle"
+               aria-label="Dark mode">
+
+        <span class="slider"></span>
+    </label>
+
+    <p class="modeLabel">Dark Mode</p>
+
+    <div id="tips"></div>
+
+    <p class="disclaimer">
+        Educational security tool.
+        Results do not guarantee website safety.
+    </p>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>

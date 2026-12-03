@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Phish Detector",
+  "version": "1.0.0",
+  "description": "Identifies potential phishing websites using heuristic URL analysis and domain intelligence.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.api-ninjas.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
